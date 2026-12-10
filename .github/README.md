@@ -1,12 +1,12 @@
 # 🟡 Community Browser CDN Build – JavaScript SDK Client Package
 
 This repository provides a **community-maintained, browser-ready distribution** of the npm module
-[`@aws-sdk/client-organizations`](https://www.npmjs.com/package/@aws-sdk/client-organizations/v/3.1187.0).
+[`@aws-sdk/client-organizations`](https://www.npmjs.com/package/@aws-sdk/client-organizations/v/3.1188.0).
 
 Refer to the links below for detailed documentation:
 - All Services - [https://cloud-sdk-builds.github.io](https://cloud-sdk-builds.github.io/)
 - @aws-sdk/client-organizations - [https://cloud-sdk-builds.github.io/?sdk=client-organizations](https://cloud-sdk-builds.github.io/?sdk=client-organizations)
-- @aws-sdk/client-organizations v3.1187.0 - [https://cloud-sdk-builds.github.io/?sdk=client-organizations&version=3.1187.0](https://cloud-sdk-builds.github.io/?sdk=client-organizations&version=3.1187.0)
+- @aws-sdk/client-organizations v3.1188.0 - [https://cloud-sdk-builds.github.io/?sdk=client-organizations&version=3.1188.0](https://cloud-sdk-builds.github.io/?sdk=client-organizations&version=3.1188.0)
 
 Each package is **automatically built and published to a CDN**, allowing developers to use the SDK client **directly in browsers** with **zero bundling or build steps**.
 
@@ -33,13 +33,13 @@ You can use this package directly in the browser via **jsDelivr** using an **imp
 CDN URL
 
 ```text
-https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-organizations@3.1187.0/index.min.mjs
+https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-organizations@3.1188.0/index.min.mjs
 ```
 
 SRI SHA Hash
 
 ```text
-sha384-xkWB6QBm6rIJ9Bkz0z8ul/AVdW1dKfwLXGWnx5Q5+/tVrf0vUbbFBEAwkyBaUNEd
+sha384-vB6GFuw0nnNazEDSdjihK6aArOXn9JxleL0UUCV168dNpyvwl/OBWS3NIbDsu0xb
 ```
 
 ### 📌 Latest Version
@@ -66,10 +66,10 @@ ImportMap
 <script type="importmap">
       {
         "imports": {
-            "@aws-sdk/client-organizations": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-organizations@3.1187.0/index.min.mjs"
+            "@aws-sdk/client-organizations": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-organizations@3.1188.0/index.min.mjs"
         },
           "integrity": {
-            "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-organizations@3.1187.0/index.min.mjs": "sha384-xkWB6QBm6rIJ9Bkz0z8ul/AVdW1dKfwLXGWnx5Q5+/tVrf0vUbbFBEAwkyBaUNEd"
+            "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-organizations@3.1188.0/index.min.mjs": "sha384-vB6GFuw0nnNazEDSdjihK6aArOXn9JxleL0UUCV168dNpyvwl/OBWS3NIbDsu0xb"
         }
       }
 </script>
@@ -86,10 +86,10 @@ Full Importmap Example
             <script type="importmap">
                   {
                     "imports": {
-                        "@aws-sdk/client-organizations": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-organizations@3.1187.0/index.min.mjs"
+                        "@aws-sdk/client-organizations": "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-organizations@3.1188.0/index.min.mjs"
                     },
                       "integrity": {
-                        "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-organizations@3.1187.0/index.min.mjs": "sha384-xkWB6QBm6rIJ9Bkz0z8ul/AVdW1dKfwLXGWnx5Q5+/tVrf0vUbbFBEAwkyBaUNEd"
+                        "https://cdn.jsdelivr.net/gh/cloud-sdk-builds/client-organizations@3.1188.0/index.min.mjs": "sha384-vB6GFuw0nnNazEDSdjihK6aArOXn9JxleL0UUCV168dNpyvwl/OBWS3NIbDsu0xb"
                     }
                   }
             </script>
@@ -156,7 +156,7 @@ Replace
 
 When using CDN builds in production environments:
 
-* Always pin to a specific version (`@3.1187.0`)
+* Always pin to a specific version (`@3.1188.0`)
 * Avoid using `latest` in production to prevent unexpected breaking changes
 
 ---
@@ -176,7 +176,7 @@ https://github.com/cloud-sdk-builds/.github/issues
 This distribution follows the license terms included in the repository:
 
 ```
-https://github.com/cloud-sdk-builds/client-organizations/blob/refs/tags/3.1187.0/LICENSE
+https://github.com/cloud-sdk-builds/client-organizations/blob/refs/tags/3.1188.0/LICENSE
 ```
 
 ---
